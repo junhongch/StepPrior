@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the dataset version used in your study."
+type: dataset
+title: "StepPrior: A Dataset for Evidence-Based Novelty Assessment"
+version: "2.0.0-rc.1"
+authors:
+  - family-names: Chen
+    given-names: Junhong
+    affiliation: East China University of Science and Technology
+  - family-names: Lu
+    given-names: Yiming
+    affiliation: East China University of Science and Technology
+  - family-names: Chen
+    given-names: Zhiyong
+    affiliation: East China University of Science and Technology
+  - family-names: Ying
+    given-names: Fangli
+    affiliation: East China University of Science and Technology
+repository-code: "https://github.com/junhongch/StepPrior"
+url: "https://github.com/junhongch/StepPrior"
+keywords:
+  - scientific novelty
+  - prior art
+  - evidence attribution
+  - peer review
