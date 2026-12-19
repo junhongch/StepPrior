@@ -1,71 +1,82 @@
 <p align="center">
-  <img src="assets/cover.webp" width="100%" alt="StepPrior — Trace the evidence behind scientific novelty claims. 611 claim–paper pairs, 3,418 probes and 2,671 probe sources.">
+  <a href="https://fangli-ying.github.io/StepPrior/"><img src="assets/stepprior.png" width="442" alt="StepPrior, our red panda mascot reading an open book."></a>
 </p>
 
 <p align="center">
-  <strong>A Dataset for Fine-Grained Evidence Attribution in Scientific Novelty Assessment</strong>
+  <b><a href="https://fangli-ying.github.io/StepPrior/">🌐 Project Page</a> &nbsp;·&nbsp; <a href="https://huggingface.co/datasets/junhongch/StepPrior">🤗 Dataset</a> &nbsp;·&nbsp; <a href="https://colab.research.google.com/github/junhongch/StepPrior/blob/main/Quickstart.ipynb">🔬 Open in Colab</a> &nbsp;·&nbsp; <a href="DATA.md">📖 Data Guide</a></b>
 </p>
+
 <p align="center">
-  Junhong Chen &nbsp;·&nbsp; Yiming Lu &nbsp;·&nbsp; Zhiyong Chen &nbsp;·&nbsp; Fangli Ying<br>
-  <sub>East China University of Science and Technology &nbsp; · &nbsp; Shanghai, China</sub>
+  <strong>English</strong> &nbsp;|&nbsp; <a href="docs/README.zh-CN.md">简体中文</a> &nbsp;|&nbsp; <a href="docs/README.zh-TW.md">繁體中文</a> &nbsp;|&nbsp; <a href="docs/README.ja.md">日本語</a>
 </p>
+
 <p align="center">
-  <a href="https://huggingface.co/datasets/junhongch/StepPrior"><img height="38" alt="Hugging Face" src="assets/dataset.png"></a>
-  <a href="https://colab.research.google.com/github/junhongch/StepPrior/blob/main/Quickstart.ipynb"><img height="38" alt="Open in Colab" src="assets/colab.png"></a>
-  <a href="https://fangli-ying.github.io/StepPrior/"><img height="38" alt="Project page" src="assets/project.png"></a>
-  <a href="DATA.md"><img height="38" alt="Data dictionary" src="assets/guide.png"></a>
+  <a href="https://www.python.org/downloads/"><img src="assets/badge-python.svg" alt="Python 3.10+"></a>
+  <a href="https://huggingface.co/datasets/junhongch/StepPrior"><img src="assets/badge-dataset.svg" alt="Dataset 2.0.0-rc.1"></a>
+  <a href="LICENSE"><img src="assets/badge-code.svg" alt="Code MIT"></a>
+  <a href="https://creativecommons.org/licenses/by/4.0/"><img src="assets/badge-annotations.svg" alt="Annotations CC BY 4.0"></a>
 </p>
 
-## Which paper supports which part?
+---
 
-A reviewer points to a related paper. Does that paper establish the research problem, the proposed method, or the way the two fit together? **StepPrior** lets you check each part of a claim against the passages that support it.
+<p align="center">
+  <strong>A Dataset for Fine-Grained Evidence Attribution in Scientific Novelty Assessment</strong><br>
+  <sub>Junhong Chen &nbsp;·&nbsp; Yiming Lu &nbsp;·&nbsp; Zhiyong Chen &nbsp;·&nbsp; Fangli Ying &nbsp;·&nbsp; East China University of Science and Technology</sub>
+</p>
 
-![A constructed probe combines the task of correcting photo exposure from one paper with adaptive bins for depth estimation from another.](assets/example.webp)
+## 👋 Overview
 
-In this [validation example](https://huggingface.co/datasets/junhongch/StepPrior/viewer/probes/validation?row=68), [Paper A](https://openaccess.thecvf.com/content/CVPR2021/html/Afifi_Learning_Multi-Scale_Photo_Exposure_Correction_CVPR_2021_paper.html) supplies the problem. [AdaBins](https://openaccess.thecvf.com/content/CVPR2021/html/Bhat_AdaBins_Depth_Estimation_Using_Adaptive_Bins_CVPR_2021_paper.html) supplies the method. We constructed the combination. Neither paper alone establishes the full claim.
+**StepPrior** helps you check what earlier papers actually established. Given a scientific claim, can a model find the passages that support each part and explain what is still new?
 
-[Inspect the two source IDs](https://huggingface.co/datasets/junhongch/StepPrior/viewer/probe_keys/validation?row=68) &nbsp;·&nbsp; [Trace the supporting passages in the notebook](Quickstart.ipynb)
+- **[Disputes](https://huggingface.co/datasets/junhongch/StepPrior/viewer/disputes/evaluation)** follows a reviewer’s objection back to the cited papers. Compare **611 claim–paper pairs** with **1,247 evidence excerpts**.
+- **[Probes](https://huggingface.co/datasets/junhongch/StepPrior/viewer/probes/validation)** changes a claim while keeping its sources known. Explore **3,418 constructed claims** from **2,671 papers** across nine domains.
 
-## Two ways to test attribution
+## 🐾 One claim, two papers
 
-| Collection | What stays fixed? | What can you test? |
-| :-- | :-- | :-- |
-| [**Disputes**](https://huggingface.co/datasets/junhongch/StepPrior/viewer/disputes/evaluation) | A claim challenged in a public review | How much does each cited paper establish? Explore **611 pairs** and **1,247 excerpts** across 423 manuscripts. |
-| [**Probes**](https://huggingface.co/datasets/junhongch/StepPrior/viewer/probes/validation) | A source paper reused across claims | Does the explanation change when we paraphrase, omit a step or combine sources? Explore **3,418 claims** from **2,671 papers** in nine domains. |
+Can we use adaptive bins to correct photo exposure? This example combines the problem from one paper with a method from another.
+
+![Paper A supplies the exposure problem. Paper B supplies adaptive bins for depth estimation. StepPrior combines them into one test claim.](assets/example-en.png)
+
+[🔎 Inspect the claim](https://huggingface.co/datasets/junhongch/StepPrior/viewer/probes/validation?row=68) · [🗝️ Check its sources](https://huggingface.co/datasets/junhongch/StepPrior/viewer/probe_keys/validation?row=68) · [📓 Follow the evidence](Quickstart.ipynb)
 
 <details>
-<summary><b>Follow a real dispute</b> &nbsp;·&nbsp; Does either paper describe the alignment step?</summary>
+<summary><b>Where did each part come from?</b></summary>
 
-A [reviewer of VRG-SLT](https://openreview.net/forum?id=7kRFnSFN89&noteId=T44KEzBFwu) raised two precedents for a sign language translation system. The disputed claim connects discrete sign codes to text.
-
-| Cited paper | What the recorded excerpt supports | Reference label |
-| --- | --- | --- |
-| [G2P-DDM](https://arxiv.org/abs/2208.09141v3) | Encoding continuous poses as discrete representations | Partial overlap |
-| [YouTube-ASL](https://arxiv.org/abs/2306.15162v2) | Fine-tuning a pretrained language model | Partial overlap |
-
-Neither excerpt describes how the sign codes are aligned with text. To check this case, look up `cg_9aa7948e320bbce53a595087` in `claim_groups` and follow its pair IDs into `dispute_index` and `quotes`. The labels are machine judgments about the available evidence.
+[Afifi et al.](https://openaccess.thecvf.com/content/CVPR2021/html/Afifi_Learning_Multi-Scale_Photo_Exposure_Correction_CVPR_2021_paper.html) studied exposure correction. [AdaBins](https://openaccess.thecvf.com/content/CVPR2021/html/Bhat_AdaBins_Depth_Estimation_Using_Adaptive_Bins_CVPR_2021_paper.html) uses adaptive bins for depth estimation. We constructed the combination for this test. Treating either paper as the source of the entire proposal would overstate what it established.
 
 </details>
 
-## Quick start
+<details>
+<summary><b>What does a real review dispute look like?</b></summary>
 
-[Run the notebook in Colab](https://colab.research.google.com/github/junhongch/StepPrior/blob/main/Quickstart.ipynb) to follow the example above. It uses standard Python and public data. No model credentials or GPU are needed.
+A [reviewer of VRG-SLT](https://openreview.net/forum?id=7kRFnSFN89&noteId=T44KEzBFwu) pointed to two earlier papers. The disputed claim concerned aligning discrete sign codes with text.
 
-To load the claims directly, install [Datasets](https://huggingface.co/docs/datasets/installation) with `pip install datasets`.
+| Prior paper | What the excerpt supports | Machine label |
+| :-- | :-- | :-- |
+| [G2P-DDM](https://arxiv.org/abs/2208.09141v3) | Encoding continuous poses as discrete representations | Partial overlap |
+| [YouTube-ASL](https://arxiv.org/abs/2306.15162v2) | Fine-tuning a pretrained language model | Partial overlap |
+
+Neither excerpt describes the alignment step. Open `claim_groups` and follow the two pair IDs for `cg_9aa7948e320bbce53a595087` into `dispute_index` and `quotes` to inspect the evidence.
+
+</details>
+
+## 🚀 Quick start
+
+[Open the notebook in Colab](https://colab.research.google.com/github/junhongch/StepPrior/blob/main/Quickstart.ipynb) to run both examples. No GPU or model credentials are needed. For local use, install `datasets` with `pip install datasets`.
 
 ```python
 from datasets import load_dataset
 
 probes = load_dataset("junhongch/StepPrior", "probes", split="validation")
-example = next(p for p in probes if p["probe_id"] == "q_20a60d777696")
-print(example["problem"])
-print(example["method"])
+row = next(p for p in probes if p["probe_id"] == "q_20a60d777696")
+print(row["problem"], row["method"], sep="\n")
 ```
 
-Pass only the problem and method to the model. Join the reference fields by `probe_id` after prediction. The [data dictionary](DATA.md) maps all 17 configurations.
+Only send `problem` and `method` to the model. Use `probe_id` to join the scoring key after prediction.
 
-<details>
-<summary><b>Download the full dataset and verify it locally</b> &nbsp;·&nbsp; Python 3.10+</summary>
+## 🧰 Usage
+
+Download and verify a complete snapshot with **Python 3.10+**. The [loader and scoring functions](stepprior.py) use the standard library.
 
 ```bash
 git clone https://github.com/junhongch/StepPrior.git
@@ -77,25 +88,26 @@ python stepprior.py ./StepPrior-data summary
 python -m unittest -v
 ```
 
-The [loader and scorers](stepprior.py) use the Python standard library. Verification checks file hashes, row counts, identifiers, source splits and evidence links. The snapshot includes both JSONL records and Parquet views of the same rows.
+| I want to… | Start here |
+| :-- | :-- |
+| Browse claims and source passages | [Dataset viewer](https://huggingface.co/datasets/junhongch/StepPrior) · [17 configurations explained](DATA.md) |
+| Check source overlap and omissions | [Worked examples](Quickstart.ipynb) · [Data splits](DATA.md#probes) |
+| Score predictions | [Input formats and commands](EVALUATION.md#running-the-companion-code) |
+| Understand labels, dates and reuse | [Provenance and limitations](PROVENANCE.md) |
 
-</details>
+## 🧪 Evaluation
 
-## Evaluation
+The study compares a generic passage selector with the same selector trained on StepPrior. Candidate papers are fixed within each comparison.
 
-Use the [evaluation protocol](EVALUATION.md) to score overlap labels, matched coverage judgments and sentence retrieval. The repository includes a loader, mechanical scoring functions, tests and a walkthrough. To reproduce the downstream experiments, supply your own selector, semantic verifier and model weights.
-
-| Reported measure | Generic selector | Trained on StepPrior |
+| Measure | Generic | StepPrior-trained |
 | :-- | --: | --: |
 | Evidence Hit@1 · 1,268 queries | 69.6% | **72.9%** |
 | Verified F1 · [NovGauge](https://huggingface.co/datasets/ZitaGo/NovGauge) | 34.9 | **37.9** |
 | Supported explanations · [Idea Novelty Checker](https://github.com/simra-shahid/idea_novelty_checker) | 71 / 96 | **75 / 96** |
 
-The last row covers 32 proposals evaluated by three models. The 95% interval for the change in supported explanations spans zero. See [how the comparisons were run](EVALUATION.md#external-evaluation).
+The last row covers three models and 32 proposals. The 95% interval for the change in supported explanations includes zero. The [protocol](EVALUATION.md) describes the selector and verifier. The toolkit provides data loading, validation and scoring. It does not include trained weights or a semantic verifier.
 
-## Citation and reuse
-
-Cite the dataset version you used. [Citation file](CITATION.cff) &nbsp;·&nbsp; [Version history](CHANGELOG.md) &nbsp;·&nbsp; [Sources and limitations](PROVENANCE.md)
+## 📚 Citation
 
 ```bibtex
 @misc{chen2026stepprior,
@@ -108,6 +120,6 @@ Cite the dataset version you used. [Citation file](CITATION.cff) &nbsp;·&nbsp; 
 }
 ```
 
-[MIT](LICENSE) covers the code. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers the original annotations and compilation. Third-party text retains its [source terms](PROVENANCE.md#rights).
+## 🤝 License and contact
 
-For a correction or removal, [contact the maintainer](mailto:caipirinhamockct@gmail.com) with the version, record ID and source.
+[MIT](LICENSE) covers the code. Original annotations and compilation use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party texts retain their [source terms](PROVENANCE.md#rights). For corrections and removal requests, [contact the maintainer](mailto:caipirinhamockct@gmail.com) with the dataset version, record ID and source.

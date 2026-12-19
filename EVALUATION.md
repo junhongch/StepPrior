@@ -1,6 +1,6 @@
 # Evaluation protocol
 
-Use the reference labels only after the model has answered. The tools below score your predictions. The [project overview](https://github.com/junhongch/StepPrior#evaluation) reports selected aggregate results.
+Use the reference labels only after the model has answered. The tools below score your predictions. The [project overview](https://github.com/junhongch/StepPrior#-evaluation) reports selected aggregate results.
 
 ## Disputes
 
