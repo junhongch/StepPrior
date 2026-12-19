@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b><a href="https://fangli-ying.github.io/StepPrior/">🌐 プロジェクト</a> &nbsp;·&nbsp; <a href="https://huggingface.co/datasets/junhongch/StepPrior">🤗 データセット</a> &nbsp;·&nbsp; <a href="https://colab.research.google.com/github/junhongch/StepPrior/blob/main/Quickstart.ipynb">🔬 Colab で開く</a> &nbsp;·&nbsp; <a href="../DATA.md">📖 データ仕様</a></b>
+  <b><a href="https://fangli-ying.github.io/StepPrior/">🌐&nbsp;公式</a> · <a href="https://huggingface.co/datasets/junhongch/StepPrior">🤗&nbsp;データ</a> · <a href="https://colab.research.google.com/github/junhongch/StepPrior/blob/main/Quickstart.ipynb">🔬&nbsp;Colab</a> · <a href="../DATA.md">📖&nbsp;ガイド</a></b>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 
 <p align="center">
   <strong>科学研究の新規性評価に向けた、主張と根拠の対応を検証するデータセット</strong><br>
-  <sub>Junhong Chen &nbsp;·&nbsp; Yiming Lu &nbsp;·&nbsp; Zhiyong Chen &nbsp;·&nbsp; Fangli Ying &nbsp;·&nbsp; 華東理工大学</sub>
+  <sub>Junhong Chen &nbsp;·&nbsp; Yiming Lu &nbsp;·&nbsp; Zhiyong Chen &nbsp;·&nbsp; Fangli Ying<br>華東理工大学</sub>
 </p>
 
 ## 👋 概要

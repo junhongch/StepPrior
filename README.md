@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b><a href="https://fangli-ying.github.io/StepPrior/">🌐 Project Page</a> &nbsp;·&nbsp; <a href="https://huggingface.co/datasets/junhongch/StepPrior">🤗 Dataset</a> &nbsp;·&nbsp; <a href="https://colab.research.google.com/github/junhongch/StepPrior/blob/main/Quickstart.ipynb">🔬 Open in Colab</a> &nbsp;·&nbsp; <a href="DATA.md">📖 Data Guide</a></b>
+  <b><a href="https://fangli-ying.github.io/StepPrior/">🌐&nbsp;Site</a> · <a href="https://huggingface.co/datasets/junhongch/StepPrior">🤗&nbsp;Data</a> · <a href="https://colab.research.google.com/github/junhongch/StepPrior/blob/main/Quickstart.ipynb">🔬&nbsp;Colab</a> · <a href="DATA.md">📖&nbsp;Guide</a></b>
 </p>
 
 <p align="center">
@@ -21,15 +21,15 @@
 
 <p align="center">
   <strong>A Dataset for Fine-Grained Evidence Attribution in Scientific Novelty Assessment</strong><br>
-  <sub>Junhong Chen &nbsp;·&nbsp; Yiming Lu &nbsp;·&nbsp; Zhiyong Chen &nbsp;·&nbsp; Fangli Ying &nbsp;·&nbsp; East China University of Science and Technology</sub>
+  <sub>Junhong Chen &nbsp;·&nbsp; Yiming Lu &nbsp;·&nbsp; Zhiyong Chen &nbsp;·&nbsp; Fangli Ying<br>East China University of Science and Technology</sub>
 </p>
 
 ## 👋 Overview
 
-**StepPrior** helps you check what earlier papers actually established. Given a scientific claim, can a model find the passages that support each part and explain what is still new?
+**StepPrior** tests whether a model can explain which parts of a research idea appeared in prior work and point to the passages that support its answer.
 
-- **[Disputes](https://huggingface.co/datasets/junhongch/StepPrior/viewer/disputes/evaluation)** follows a reviewer’s objection back to the cited papers. Compare **611 claim–paper pairs** with **1,247 evidence excerpts**.
-- **[Probes](https://huggingface.co/datasets/junhongch/StepPrior/viewer/probes/validation)** changes a claim while keeping its sources known. Explore **3,418 constructed claims** from **2,671 papers** across nine domains.
+- **[Disputes](https://huggingface.co/datasets/junhongch/StepPrior/viewer/disputes/evaluation)** · Follow a reviewer’s objection back to the cited papers. Compare **611 claim–paper pairs** with **1,247 evidence excerpts**.
+- **[Probes](https://huggingface.co/datasets/junhongch/StepPrior/viewer/probes/validation)** · Vary the claim and track what each source contributes. Explore **3,418 constructed claims** from **2,671 papers** across nine domains.
 
 ## 🐾 One claim, two papers
 

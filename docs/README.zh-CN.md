@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b><a href="https://fangli-ying.github.io/StepPrior/">🌐 项目主页</a> &nbsp;·&nbsp; <a href="https://huggingface.co/datasets/junhongch/StepPrior">🤗 数据集</a> &nbsp;·&nbsp; <a href="https://colab.research.google.com/github/junhongch/StepPrior/blob/main/Quickstart.ipynb">🔬 在 Colab 中运行</a> &nbsp;·&nbsp; <a href="../DATA.md">📖 数据字典</a></b>
+  <b><a href="https://fangli-ying.github.io/StepPrior/">🌐&nbsp;主页</a> · <a href="https://huggingface.co/datasets/junhongch/StepPrior">🤗&nbsp;数据</a> · <a href="https://colab.research.google.com/github/junhongch/StepPrior/blob/main/Quickstart.ipynb">🔬&nbsp;Colab</a> · <a href="../DATA.md">📖&nbsp;指南</a></b>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 
 <p align="center">
   <strong>面向科学新颖性评估的细粒度证据归因数据集</strong><br>
-  <sub>Junhong Chen &nbsp;·&nbsp; Yiming Lu &nbsp;·&nbsp; Zhiyong Chen &nbsp;·&nbsp; Fangli Ying &nbsp;·&nbsp; 华东理工大学</sub>
+  <sub>Junhong Chen &nbsp;·&nbsp; Yiming Lu &nbsp;·&nbsp; Zhiyong Chen &nbsp;·&nbsp; Fangli Ying<br>华东理工大学</sub>
 </p>
 
 ## 👋 项目简介
