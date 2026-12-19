@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.png" width="100%" alt="StepPrior — Trace the evidence behind scientific novelty claims. 611 claim–paper pairs, 3,418 probes and 2,671 probe sources.">
+  <img src="assets/cover.webp" width="100%" alt="StepPrior — Trace the evidence behind scientific novelty claims. 611 claim–paper pairs, 3,418 probes and 2,671 probe sources.">
 </p>
 
 <p align="center">
@@ -20,9 +20,9 @@
 
 A reviewer points to a related paper. Does that paper establish the research problem, the proposed method, or the way the two fit together? **StepPrior** lets you check each part of a claim against the passages that support it.
 
-![A constructed probe combines the task of correcting photo exposure from one paper with adaptive bins for depth estimation from another.](assets/example.png)
+![A constructed probe combines the task of correcting photo exposure from one paper with adaptive bins for depth estimation from another.](assets/example.webp)
 
-In this [validation example](https://huggingface.co/datasets/junhongch/StepPrior/viewer/probes/validation?row=68), [Paper A](https://doi.org/10.1109/CVPR46437.2021.00904) supplies the problem. [AdaBins](https://doi.org/10.1109/CVPR46437.2021.00400) supplies the method. We constructed the combination. Neither paper alone establishes the full claim.
+In this [validation example](https://huggingface.co/datasets/junhongch/StepPrior/viewer/probes/validation?row=68), [Paper A](https://openaccess.thecvf.com/content/CVPR2021/html/Afifi_Learning_Multi-Scale_Photo_Exposure_Correction_CVPR_2021_paper.html) supplies the problem. [AdaBins](https://openaccess.thecvf.com/content/CVPR2021/html/Bhat_AdaBins_Depth_Estimation_Using_Adaptive_Bins_CVPR_2021_paper.html) supplies the method. We constructed the combination. Neither paper alone establishes the full claim.
 
 [Inspect the two source IDs](https://huggingface.co/datasets/junhongch/StepPrior/viewer/probe_keys/validation?row=68) &nbsp;·&nbsp; [Trace the supporting passages in the notebook](Quickstart.ipynb)
 
@@ -83,7 +83,7 @@ The [loader and scorers](stepprior.py) use the Python standard library. Verifica
 
 ## Evaluation
 
-Use the [evaluation protocol](EVALUATION.md) to score overlap labels, matched coverage judgments and sentence retrieval. The repository includes a loader, mechanical scoring functions, tests and a walkthrough. The passage selector, semantic verifier and trained model weights used in the study are outside this toolkit.
+Use the [evaluation protocol](EVALUATION.md) to score overlap labels, matched coverage judgments and sentence retrieval. The repository includes a loader, mechanical scoring functions, tests and a walkthrough. To reproduce the downstream experiments, supply your own selector, semantic verifier and model weights.
 
 | Reported measure | Generic selector | Trained on StepPrior |
 | :-- | --: | --: |
@@ -99,7 +99,8 @@ Cite the dataset version you used. [Citation file](CITATION.cff) &nbsp;·&nbsp; 
 
 ```bibtex
 @misc{chen2026stepprior,
-  title   = {{StepPrior}: A Dataset for Fine-Grained Evidence Attribution in Scientific Novelty Assessment},
+  title   = {{StepPrior}: A Dataset for Fine-Grained Evidence Attribution
+             in Scientific Novelty Assessment},
   author  = {Chen, Junhong and Lu, Yiming and Chen, Zhiyong and Ying, Fangli},
   year    = {2026},
   version = {2.0.0-rc.1},
