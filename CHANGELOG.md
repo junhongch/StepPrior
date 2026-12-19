@@ -7,4 +7,4 @@
 - Kept the cited version and evidence version separately. Added a reproducible 365-pair strict subset.
 - Included the 900 paraphrases alongside 1,770 trims and 748 compositions.
 - Added source links, role checks, development-only evidence candidates and manifest checksums.
-- This release candidate contains no benchmark scores or model-generated evaluation results.
+- Public release of the documentation, loading examples and reference tables. Per-item predictions and model weights are outside this snapshot.

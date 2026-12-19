@@ -52,4 +52,4 @@ Use `validation` for the 563 development examples and `test` for the 2,855 held-
 
 ## Storage and model inputs
 
-The full candidate places third-party prose under `texts/`. A reduced metadata and annotation export omits that folder and its configurations. It cannot reproduce the full evidence task. Raw review handles, private paths, model call logs and unpublished prediction files are excluded from both. Split assignment and separate keys protect the prompt boundary only if applications respect them. They do not make a public answer file secret.
+The public snapshot includes third-party prose under `texts/` and equivalent typed views under `viewer/`. We omit reviewer handles, private paths, model logs and prediction files. Present only the input fields to the model. Look up the reference fields separately when scoring.

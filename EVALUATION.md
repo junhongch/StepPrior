@@ -1,6 +1,6 @@
 # Evaluation protocol
 
-This is a dataset and evaluation protocol. A prediction is never generated from a reference label. No results are attached to the candidate.
+Use the reference labels only after the model has answered. The tools below score your predictions. The [project overview](https://github.com/junhongch/StepPrior#evaluation) reports selected aggregate results.
 
 ## Disputes
 
@@ -24,7 +24,7 @@ Use A, D and E for [RINoBench](https://github.com/TimSchopf/RINoBench) grade err
 
 ## Running the companion code
 
-Run `python stepprior.py PATH ACTION --predictions FILE.jsonl`. Scores use the 0 to 1 scale. Report percentages in tables. The loader rejects missing or repeated scored IDs.
+Run `python stepprior.py PATH ACTION --predictions FILE.jsonl`. Scores use the 0 to 1 scale. Report percentages in tables. The scoring functions reject missing or repeated prediction IDs.
 
 | ACTION | One row of input |
 |---|---|
@@ -32,4 +32,4 @@ Run `python stepprior.py PATH ACTION --predictions FILE.jsonl`. Scores use the 0
 | coverage | `probe_id`, `source_id`, `full` (Boolean or null for an invalid response). All 747 paraphrases and 439 held-out links are required. |
 | hits | `probe_id`, `role` (problem or method), `ranked_ids` and `reference_ids`. Supply the reference IDs from a frozen independent alignment, outside the model prompt. Use an empty ranking for a failed response. |
 
-The companion covers mechanical score calculations only. Semantic checks, training, sentence alignment, full-text acquisition and the external runs require separate inputs. No experimental scores are included.
+The companion covers mechanical score calculations only. Semantic checks, training, sentence alignment, full-text acquisition and the external runs require separate inputs. The package does not include per-item model predictions or trained selector weights.
